@@ -13,5 +13,6 @@ for line in lines:
 
 tally = {k: v for k, v in sorted(tally.items(), key=lambda item: item[1], reverse=True)}
 highest = list(tally.keys())[:3]
-total = math.prod(highest)
+lowest = list(tally.keys())[-3:]
+total = math.prod(lowest)
 print(total)
